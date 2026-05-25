@@ -1,0 +1,28 @@
+{
+  "subtaskId": "EPMICMPCOD-491",
+  "jiraId": "QA-TASK-US-012-05",
+  "parentStoryId": "EPMICMPCOD-277",
+  "title": "Execute regression tests for profile and assessment detail flows",
+  "summary": "Verify existing profile and assessment endpoints are unaffected by authorization changes.",
+  "description": "Run the regression suite for user profile and assessment listing endpoints to confirm their behaviour is unchanged after the profile and assessment detail service updates. Verify that the dashboard endpoint (US-011) continues to return consistent data alongside the new detail endpoint. Record any regressions and raise defects before story sign-off.",
+  "testingType": "Regression Testing",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "2h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Given an authenticated user, when GET /api/profile is requested, then the service returns the profile data for the token identity only.",
+    "AC-2: Given an assessment assigned to the authenticated user, when GET /api/assessments/:id is requested, then the service returns the user-facing assessment details for that assignment."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Profile responses must be resolved from the authenticated token identity rather than a caller-supplied user identifier."
+  ],
+  "dependencyMapping": "QA-TASK-US-012-03 (EPMICMPCOD-489)",
+  "jiraMetadata": {
+    "issueId": "13983841",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-491"
+  }
+}
+

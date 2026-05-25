@@ -1,0 +1,29 @@
+{
+  "subtaskId": "EPMICMPCOD-472",
+  "jiraId": "QA-TASK-US-001-04",
+  "parentStoryId": "EPMICMPCOD-269",
+  "title": "Validate EPAM domain restriction and JWT expiry enforcement",
+  "summary": "Verify business rules enforcing EPAM-only domain eligibility and mandatory JWT expiry claim.",
+  "description": "Validate that the system strictly enforces the two business rules: (1) only EPAM-domain accounts can authenticate — test with every supported non-EPAM domain to confirm rejection at domain check before password validation; (2) every issued JWT token contains a non-null, future-dated expiry claim — decode issued tokens and assert expiry field presence and validity. Test that expired tokens are subsequently rejected on protected routes.",
+  "testingType": "Business Rules Validation",
+  "priority": "Major",
+  "status": "In Progress",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: The login flow accepts only company emails from the EPAM domain and rejects unsupported domains before token issuance.",
+    "AC-2: A successful login returns a signed JWT containing user identity, role, and expiry claims."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Only EPAM-domain accounts are eligible for credential-based authentication.",
+    "BR-2: Every issued JWT must include an expiry claim for session enforcement."
+  ],
+  "dependencyMapping": "QA-TASK-US-001-02 (EPMICMPCOD-470)",
+  "jiraMetadata": {
+    "issueId": "13983806",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-472"
+  }
+}
+

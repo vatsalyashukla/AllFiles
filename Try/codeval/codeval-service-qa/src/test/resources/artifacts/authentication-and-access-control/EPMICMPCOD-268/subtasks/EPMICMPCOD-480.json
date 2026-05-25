@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-480",
+  "jiraId": "QA-TASK-US-002-06",
+  "parentStoryId": "EPMICMPCOD-268",
+  "title": "Automate role-based route authorization tests",
+  "summary": "Create automated test scripts covering all acceptance criteria for JWT validation and role enforcement.",
+  "description": "Write automated API test scripts in BDD/Gherkin format covering all token and role combinations for each protected route category. Scripts must assert correct HTTP status codes, response body structure, and absence of data side-effects on rejected calls. Integrate the suite into the CI pipeline to run on every build touching auth or routing layers.",
+  "testingType": "Automation",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "8h",
+  "assigneeHint": "SDET",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Protected routes validate JWT signature, expiry, and required role claims before executing business logic.",
+    "AC-2: Admin-only endpoints reject authenticated users whose role claim is not Admin.",
+    "AC-3: Authenticated user routes reject requests with missing, expired, or invalid JWT tokens."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Every protected API request must pass JWT validation middleware before route handling.",
+    "BR-2: Role enforcement must distinguish Admin-only routes from authenticated User routes."
+  ],
+  "dependencyMapping": "QA-TASK-US-002-05 (EPMICMPCOD-479)",
+  "jiraMetadata": {
+    "issueId": "13983819",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-480"
+  }
+}
+

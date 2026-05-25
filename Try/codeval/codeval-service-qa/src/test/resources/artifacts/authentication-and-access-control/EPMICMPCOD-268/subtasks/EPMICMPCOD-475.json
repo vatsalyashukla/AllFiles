@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-475",
+  "jiraId": "QA-TASK-US-002-01",
+  "parentStoryId": "EPMICMPCOD-268",
+  "title": "Design test cases for JWT validation and role-based route access",
+  "summary": "Create test cases for JWT signature/expiry validation and Admin vs User route access control.",
+  "description": "Design test cases covering: JWT signature validation (valid, tampered, missing), JWT expiry enforcement (active, expired, not-yet-valid), Admin-only route access for Admin role, Admin-only route rejection for User role, authenticated user route access with valid JWT, and authenticated user route rejection for missing/expired/invalid tokens. Map each test case to the corresponding acceptance criterion.",
+  "testingType": "Test Design",
+  "priority": "Major",
+  "status": "In Progress",
+  "originalEstimate": "4h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Protected routes validate JWT signature, expiry, and required role claims before executing business logic.",
+    "AC-2: Admin-only endpoints reject authenticated users whose role claim is not Admin.",
+    "AC-3: Authenticated user routes reject requests with missing, expired, or invalid JWT tokens."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Every protected API request must pass JWT validation middleware before route handling.",
+    "BR-2: Role enforcement must distinguish Admin-only routes from authenticated User routes."
+  ],
+  "dependencyMapping": "None",
+  "jiraMetadata": {
+    "issueId": "13983811",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-475"
+  }
+}
+

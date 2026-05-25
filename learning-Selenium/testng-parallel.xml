@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+==============================================================
+  testng-parallel.xml
+  Run with: mvn test -DsuiteXmlFile=testng-parallel.xml
+==============================================================
+  Demonstrates PARALLEL TEST EXECUTION.
+
+  parallel="methods"  → each @Test method runs in its own thread
+  parallel="tests"    → each <test> block runs in its own thread
+  parallel="classes"  → each class runs in its own thread
+
+  thread-count = max number of simultaneous threads
+
+  IMPORTANT:
+   - Each thread must get its own WebDriver instance.
+   - Use ThreadLocal<WebDriver> in BaseTest for thread-safety.
+   - See Lesson19_Parallel for the thread-safe base class.
+==============================================================
+-->
+<suite name="Parallel Execution Suite" parallel="methods" thread-count="3" verbose="1">
+
+    <listeners>
+        <listener class-name="org.example.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Smoke Tests — Parallel">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="org.example.lessons.Lesson19_ParallelTests"/>
+        </classes>
+    </test>
+
+</suite>
+

@@ -1,0 +1,5 @@
+{
+  "problem_statement": "Reverse a linked list",
+  "solution_code": "def reverse(head):\n    prev = None\n    while head:\n        next_node = head.next\n        head.next = prev\n        prev = head\n        head = next_node\n    return prev"
+}
+

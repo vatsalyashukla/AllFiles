@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-482",
+  "jiraId": "QA-TASK-US-011-01",
+  "parentStoryId": "EPMICMPCOD-276",
+  "title": "Design test cases for user dashboard assessment summary endpoint",
+  "summary": "Create test cases for GET /api/dashboard covering user scoping, attempt state, and authorization checks.",
+  "description": "Design test cases covering: GET /api/dashboard with valid JWT returning only the authenticated user's assigned assessments and completion history; GET /api/dashboard verifying each assessment entry includes sufficient state to determine start, resume, or review actions; GET /api/dashboard with missing or invalid token returning rejection before resolving user data; GET /api/dashboard asserting no admin authoring or assignment-management fields are exposed. Map each test case to the relevant acceptance criterion and business rule.",
+  "testingType": "Test Design",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Given an authenticated user, when GET /api/dashboard is requested, then the service returns only that user's assigned assessment summaries and prior attempt statuses.",
+    "AC-2: Given dashboard data is returned, when an assessment is listed, then the payload includes enough state to determine whether the user can start, resume, or review that assessment.",
+    "AC-3: Given a missing or invalid token, when GET /api/dashboard is requested, then the service rejects the request before resolving user assessment data."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Dashboard payloads must be scoped to the authenticated user identity only.",
+    "BR-2: Dashboard responses must not expose admin authoring or assignment-management fields."
+  ],
+  "dependencyMapping": "None",
+  "jiraMetadata": {
+    "issueId": "13983842",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-482"
+  }
+}
+

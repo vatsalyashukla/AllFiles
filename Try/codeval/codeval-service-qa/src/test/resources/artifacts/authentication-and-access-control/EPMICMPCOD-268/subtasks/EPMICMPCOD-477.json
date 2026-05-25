@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-477",
+  "jiraId": "QA-TASK-US-002-03",
+  "parentStoryId": "EPMICMPCOD-268",
+  "title": "Validate protected route API responses for Admin and User roles",
+  "summary": "Execute API tests verifying correct HTTP status codes and responses for role-gated routes.",
+  "description": "Test all protected API routes by sending requests with each JWT type prepared in QA-TASK-US-002-02. Verify: Admin-only routes return HTTP 200 for Admin JWT and HTTP 403 for User JWT; authenticated user routes return HTTP 200 for valid JWT and HTTP 401 for missing/expired/invalid JWT; JWT validation middleware runs before business logic by confirming no data side-effects on rejected requests. Validate response body structure for all rejection responses.",
+  "testingType": "API Testing",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "5h",
+  "assigneeHint": "SDET",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Protected routes validate JWT signature, expiry, and required role claims before executing business logic.",
+    "AC-2: Admin-only endpoints reject authenticated users whose role claim is not Admin.",
+    "AC-3: Authenticated user routes reject requests with missing, expired, or invalid JWT tokens."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Every protected API request must pass JWT validation middleware before route handling.",
+    "BR-2: Role enforcement must distinguish Admin-only routes from authenticated User routes."
+  ],
+  "dependencyMapping": "QA-TASK-US-002-02 (EPMICMPCOD-476)",
+  "jiraMetadata": {
+    "issueId": "13983815",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-477"
+  }
+}
+

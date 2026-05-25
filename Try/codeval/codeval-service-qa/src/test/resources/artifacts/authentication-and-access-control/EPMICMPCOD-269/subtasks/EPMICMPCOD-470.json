@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-470",
+  "jiraId": "QA-TASK-US-001-02",
+  "parentStoryId": "EPMICMPCOD-269",
+  "title": "Prepare test data for EPAM domain login scenarios",
+  "summary": "Create valid and invalid email datasets for EPAM domain authentication testing.",
+  "description": "Prepare test datasets covering: valid EPAM domain accounts (@epam.com), non-EPAM domain emails (@gmail.com, @outlook.com, @company.net), malformed email addresses, empty credentials, and accounts with different roles (Admin, User). Ensure all prerequisite user records are available in the test environment before execution.",
+  "testingType": "Test Data Preparation",
+  "priority": "Major",
+  "status": "In Progress",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: The login flow accepts only company emails from the EPAM domain and rejects unsupported domains before token issuance.",
+    "AC-2: A successful login returns a signed JWT containing user identity, role, and expiry claims.",
+    "AC-3: Failed authentication attempts do not issue a JWT and return an authentication error response."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Only EPAM-domain accounts are eligible for credential-based authentication.",
+    "BR-2: Every issued JWT must include an expiry claim for session enforcement."
+  ],
+  "dependencyMapping": "QA-TASK-US-001-01 (EPMICMPCOD-469)",
+  "jiraMetadata": {
+    "issueId": "13983803",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-470"
+  }
+}
+

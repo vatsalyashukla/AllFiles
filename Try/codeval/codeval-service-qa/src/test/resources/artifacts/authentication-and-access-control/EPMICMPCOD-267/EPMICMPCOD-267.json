@@ -1,0 +1,106 @@
+{
+  "userStoryId": "EPMICMPCOD-267",
+  "epicId": "EPMICMPCOD-259",
+  "epicName": "Team1-Authentication and Access Control",
+  "title": "Team1-Support Password Recovery and User Context Retrieval",
+  "summary": "Provide password reset flows and authenticated user context retrieval APIs.",
+  "description": "The authentication service must expose forgot-password and reset-password operations and return the current logged-in user context for valid tokens.",
+  "story": "As a System, I want to support password recovery and user context lookup, so that authenticated access can be restored and user sessions can resolve profile identity.",
+  "actor": "System",
+  "priority": "High",
+  "storyPoints": 3,
+  "storyCategory": "DEV",
+  "status": "Closed",
+  "labels": [],
+  "components": [
+    "JAN2026-JAVA-TEAM1"
+  ],
+  "acceptanceCriteria": [
+    {
+      "id": "AC-1",
+      "description": "The forgot-password flow generates a reset action without exposing whether unrelated accounts exist."
+    },
+    {
+      "id": "AC-2",
+      "description": "The reset-password flow accepts a valid recovery context and updates the stored user credential."
+    },
+    {
+      "id": "AC-3",
+      "description": "The authenticated user-context endpoint returns the logged-in user's profile identifier for a valid JWT."
+    }
+  ],
+  "businessRules": [
+    {
+      "id": "BR-1",
+      "description": "Password reset completion requires a valid recovery context before credentials are changed."
+    }
+  ],
+  "linkedSubtasks": {
+    "devSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-493",
+        "title": "Design and Implement Forgot Password Flow",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-494",
+        "title": "Design and Implement Reset Password Flow",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-495",
+        "title": "Implement Recovery Context Generation and Validation",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-496",
+        "title": "Implement Authenticated User Context Endpoint",
+        "status": "Closed"
+      }
+    ],
+    "qaSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-464",
+        "title": "Design test cases for password recovery and user context retrieval",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-464.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-465",
+        "title": "Prepare test data for password recovery and user context scenarios",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-465.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-466",
+        "title": "Validate forgot-password, reset-password, and user-context API responses",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-466.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-467",
+        "title": "Validate recovery context requirement before credential update",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-467.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-468",
+        "title": "Execute regression tests for existing authentication flows after recovery changes",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-468.json"
+      }
+    ]
+  },
+  "jiraMetadata": {
+    "issueType": "Story",
+    "issueId": "13956623",
+    "project": "EPMICMPCOD",
+    "projectName": "EPMICMPCODEVAL",
+    "sprint": "JAVA Team 1: Sprint 1",
+    "assignee": "md_arif@epam.com",
+    "reporter": "jayanthi_nandini@epam.com",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-267",
+    "lastUpdated": "2026-05-11T00:00:00.000+0000"
+  }
+}
+

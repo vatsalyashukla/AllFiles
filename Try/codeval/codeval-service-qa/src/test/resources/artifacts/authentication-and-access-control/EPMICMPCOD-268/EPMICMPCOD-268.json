@@ -1,0 +1,132 @@
+{
+  "userStoryId": "EPMICMPCOD-268",
+  "epicId": "EPMICMPCOD-259",
+  "epicName": "Team1-Authentication and Access Control",
+  "title": "Team1-Enforce Route-Level Role Authorization",
+  "summary": "Validate JWT claims and enforce Admin and User route permissions on each request.",
+  "description": "The middleware layer must validate token signature and expiry, inspect role claims, and route requests through Admin-only or authenticated-user access checks.",
+  "story": "As a System, I want to validate JWT claims and roles on every protected request, so that each API route is accessible only to authorized identities.",
+  "actor": "System",
+  "priority": "Critical",
+  "storyPoints": 5,
+  "storyCategory": "DEV",
+  "status": "Closed",
+  "labels": [],
+  "components": [
+    "JAN2026-JAVA-TEAM1"
+  ],
+  "acceptanceCriteria": [
+    {
+      "id": "AC-1",
+      "description": "Protected routes validate JWT signature, expiry, and required role claims before executing business logic."
+    },
+    {
+      "id": "AC-2",
+      "description": "Admin-only endpoints reject authenticated users whose role claim is not Admin."
+    },
+    {
+      "id": "AC-3",
+      "description": "Authenticated user routes reject requests with missing, expired, or invalid JWT tokens."
+    }
+  ],
+  "businessRules": [
+    {
+      "id": "BR-1",
+      "description": "Every protected API request must pass JWT validation middleware before route handling."
+    },
+    {
+      "id": "BR-2",
+      "description": "Role enforcement must distinguish Admin-only routes from authenticated User routes."
+    }
+  ],
+  "linkedSubtasks": {
+    "devSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-319",
+        "title": "Config orchestrator with jira input",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-327",
+        "title": "Implement JWT validation middleware to verify token signature, expiry, and presence on protected requests",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-328",
+        "title": "Extract JWT claims (user identity and roles) and populate security context",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-329",
+        "title": "Configure role-based access control for Admin-only and authenticated-user endpoints",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-330",
+        "title": "Implement standardized error handling for unauthorized (403) and invalid/expired token (401) scenarios",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-331",
+        "title": "Write unit tests for JWT validation, role enforcement, and protected route access",
+        "status": "Closed"
+      }
+    ],
+    "qaSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-475",
+        "title": "Design test cases for JWT validation and role-based route access",
+        "status": "In Progress",
+        "artifactPath": "subtasks/EPMICMPCOD-475.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-476",
+        "title": "Prepare JWT tokens and user accounts for role authorization testing",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-476.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-477",
+        "title": "Validate protected route API responses for Admin and User roles",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-477.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-478",
+        "title": "Validate JWT middleware execution order and role distinction rules",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-478.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-479",
+        "title": "Execute manual test cases for route-level role authorization",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-479.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-480",
+        "title": "Automate role-based route authorization tests",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-480.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-481",
+        "title": "Execute regression tests for existing protected route access",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-481.json"
+      }
+    ]
+  },
+  "jiraMetadata": {
+    "issueType": "Story",
+    "issueId": "13956624",
+    "project": "EPMICMPCOD",
+    "projectName": "EPMICMPCODEVAL",
+    "sprint": "JAVA Team 1: Sprint 1",
+    "assignee": "surbhi_priya@epam.com",
+    "reporter": "jayanthi_nandini@epam.com",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-268",
+    "lastUpdated": "2026-05-11T00:00:00.000+0000"
+  }
+}
+

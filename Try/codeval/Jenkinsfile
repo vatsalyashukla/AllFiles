@@ -1,0 +1,267 @@
+pipeline {
+    agent { label 'linux' }
+
+    options {
+        timestamps()
+        disableConcurrentBuilds()
+        buildDiscarder(logRotator(numToKeepStr: '10'))
+        skipDefaultCheckout(true)
+    }
+
+    tools {
+        jdk 'JDK-21'
+    }
+
+    parameters {
+        string(
+            name: 'SONAR_PROJECT_KEY',
+            defaultValue: 'EPM-ICMP-JAN-2026-JAVA-TEAM1',
+            description: 'SonarQube project key'
+        )
+    }
+
+    environment {
+        AWS_REGION         = 'ap-south-1'
+        AWS_DEFAULT_REGION = 'ap-south-1'
+
+        ACCOUNT_ID = credentials('AWS_ACCOUNT_ID')
+
+        ECR_REPO     = "${ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/codeval/java-team1"
+
+        CLUSTER_NAME = 'codeval-cluster'
+
+        DEV_SERVICE = 'codeval-java-team1-dev-service'
+        QA_SERVICE  = 'codeval-java-team1-qa-service'
+
+        DEV_TASK_FAMILY = 'codeval-java-team1-dev-task'
+        QA_TASK_FAMILY  = 'codeval-java-team1-qa-task'
+
+        CONTAINER_NAME = 'codeval-java-team1-app'
+
+        DEV_ALB_URL = credentials('CODEVAL_DEV_ALB_URL')
+        QA_ALB_URL  = credentials('CODEVAL_QA_ALB_URL')
+
+        SONAR_HOST_URL  = 'https://sonarhyd.epam.com'
+        JACOCO_XML_PATH = 'codeval-service/target/site/jacoco/jacoco.xml'
+    }
+
+    stages {
+
+        stage('Clean Workspace') {
+            steps { cleanWs() }
+        }
+
+        stage('Checkout') {
+            steps {
+                checkout scm
+                sh 'cd codeval-service && chmod +x mvnw'
+            }
+        }
+
+        stage('Compile') {
+            steps {
+                sh 'cd codeval-service && ./mvnw -B compile'
+            }
+        }
+
+        stage('Unit Tests') {
+            steps {
+                sh 'cd codeval-service && ./mvnw -B test'
+            }
+            post {
+                always {
+                    junit 'codeval-service/**/target/surefire-reports/*.xml'
+                }
+            }
+        }
+
+        stage('Code Coverage') {
+            steps {
+                sh 'cd codeval-service && ./mvnw -B verify'
+            }
+        }
+
+        stage('SonarQube Analysis') {
+            steps {
+                withCredentials([string(credentialsId: 'Animesh-sonar-token', variable: 'SONAR_TOKEN')]) {
+                    withSonarQubeEnv('SonarHyd') {
+                        sh """
+                        cd codeval-service && ./mvnw -B sonar:sonar \
+                          -Dsonar.projectKey=${params.SONAR_PROJECT_KEY} \
+                          -Dsonar.host.url=${SONAR_HOST_URL} \
+                          -Dsonar.token=${SONAR_TOKEN} \
+                          -Dsonar.coverage.jacoco.xmlReportPaths=${JACOCO_XML_PATH}
+                        """
+                    }
+                }
+            }
+        }
+
+        stage('Quality Gate') {
+            steps {
+                timeout(time: 10, unit: 'MINUTES') {
+                    waitForQualityGate abortPipeline: true
+                }
+            }
+        }
+
+        // ✅ BUILD & PUSH ONLY FOR develop + release/*
+        // CD stages temporarily disabled
+        stage('Build & Push Docker Image') {
+            when {
+                expression { return false }
+            }
+            steps {
+                script {
+                    env.IMAGE_TAG = sh(script: 'git rev-parse --short HEAD', returnStdout: true).trim()
+                }
+
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding',
+                                  credentialsId: 'aws-jenkins-DEP-team2-creds']]) {
+                    sh """
+                    aws ecr get-login-password --region $AWS_REGION \
+                    | docker login --username AWS --password-stdin ${ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com
+
+                    docker build -t codeval-app:$IMAGE_TAG .
+
+                    docker tag codeval-app:$IMAGE_TAG $ECR_REPO:commit-$IMAGE_TAG
+                    docker push $ECR_REPO:commit-$IMAGE_TAG
+                    """
+                }
+            }
+        }
+
+        // ✅ RELEASE TAG ONLY FOR release/*
+        stage('Tag Release Image') {
+            when {
+                expression { return false }
+            }
+            steps {
+                script {
+                    env.RELEASE_VERSION = env.BRANCH_NAME.replace("release/", "")
+                }
+
+                sh """
+                docker tag $ECR_REPO:commit-$IMAGE_TAG $ECR_REPO:release-${RELEASE_VERSION}
+                docker push $ECR_REPO:release-${RELEASE_VERSION}
+                """
+            }
+        }
+
+        // ✅ APPLY SAME WHEN TO ALL CD STAGES
+        stage('Select Environment') {
+            when {
+                expression { return false }
+            }
+            steps {
+                script {
+                    if (env.BRANCH_NAME == 'develop') {
+                        env.DEPLOY_ENV     = 'dev'
+                        env.SERVICE_NAME   = DEV_SERVICE
+                        env.TASK_FAMILY    = DEV_TASK_FAMILY
+                        env.SPRING_PROFILE = 'dev'
+                        env.DEPLOY_IMAGE_TAG = "commit-${IMAGE_TAG}"
+                        env.LOG_GROUP      = '/ecs/codeval-java-team1/dev'
+                    } else {
+                        env.RELEASE_VERSION = env.BRANCH_NAME.replace("release/", "")
+                        env.DEPLOY_ENV     = 'qa'
+                        env.SERVICE_NAME   = QA_SERVICE
+                        env.TASK_FAMILY    = QA_TASK_FAMILY
+                        env.SPRING_PROFILE = 'qa'
+                        env.DEPLOY_IMAGE_TAG = "release-${RELEASE_VERSION}"
+                        env.LOG_GROUP      = '/ecs/codeval-java-team1/qa'
+                    }
+                }
+            }
+        }
+
+        stage('Register New Task Definition') {
+            when {
+                expression { return false }
+            }
+            steps {
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding',
+                                  credentialsId: 'aws-jenkins-DEP-team2-creds']]) {
+                    script {
+                        def imageUri = "${ECR_REPO}:${DEPLOY_IMAGE_TAG}"
+
+                        sh """
+                        aws ecs describe-task-definition \
+                          --task-definition ${TASK_FAMILY} \
+                          --query taskDefinition > task-def.json
+                        """
+
+                        sh """
+                        cat task-def.json | jq '
+                          .containerDefinitions[0].image = "${imageUri}" |
+                          .containerDefinitions[0].environment = [
+                            {"name":"SPRING_PROFILES_ACTIVE","value":"${SPRING_PROFILE}"}
+                          ] |
+                          .containerDefinitions[0].logConfiguration.options."awslogs-group" = "${LOG_GROUP}" |
+                          del(.taskDefinitionArn,.revision,.status,
+                              .requiresAttributes,.compatibilities,
+                              .registeredAt,.registeredBy)
+                        ' > new-task-def.json
+                        """
+
+                        env.NEW_TASK_DEF_ARN = sh(
+                            script: """
+                            aws ecs register-task-definition \
+                              --cli-input-json file://new-task-def.json \
+                              --query 'taskDefinition.taskDefinitionArn' \
+                              --output text
+                            """,
+                            returnStdout: true
+                        ).trim()
+                    }
+                }
+            }
+        }
+
+        stage('Update Service') {
+            when {
+                expression { return false }
+            }
+            steps {
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding',
+                                  credentialsId: 'aws-jenkins-DEP-team2-creds']]) {
+                    sh """
+                    aws ecs update-service \
+                      --cluster ${CLUSTER_NAME} \
+                      --service ${SERVICE_NAME} \
+                      --task-definition ${NEW_TASK_DEF_ARN} \
+                      --force-new-deployment
+                    """
+                }
+            }
+        }
+
+        stage('Wait for Deployment') {
+            when {
+                expression { return false }
+            }
+            steps {
+                withCredentials([[$class: 'AmazonWebServicesCredentialsBinding',
+                                  credentialsId: 'aws-jenkins-DEP-team2-creds']]) {
+                    sh """
+                    aws ecs wait services-stable \
+                      --cluster ${CLUSTER_NAME} \
+                      --services ${SERVICE_NAME}
+                    """
+                }
+            }
+        }
+    }
+
+    post {
+        success {
+            echo "✅ Deployment successful"
+        }
+        failure {
+            echo "❌ Deployment failed"
+        }
+        always {
+            cleanWs()
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "subtaskId": "EPMICMPCOD-481",
+  "jiraId": "QA-TASK-US-002-07",
+  "parentStoryId": "EPMICMPCOD-268",
+  "title": "Execute regression tests for existing protected route access",
+  "summary": "Verify that existing route access behaviour is not broken by role authorization middleware changes.",
+  "description": "Run the existing protected route regression suite to confirm that previously working Admin and User route access patterns are unaffected by the middleware changes introduced for role enforcement. Focus on routes that were already protected and verify their access rules remain consistent. Record any regressions and raise defects before story sign-off.",
+  "testingType": "Regression Testing",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Protected routes validate JWT signature, expiry, and required role claims before executing business logic.",
+    "AC-2: Admin-only endpoints reject authenticated users whose role claim is not Admin.",
+    "AC-3: Authenticated user routes reject requests with missing, expired, or invalid JWT tokens."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Every protected API request must pass JWT validation middleware before route handling."
+  ],
+  "dependencyMapping": "QA-TASK-US-002-05 (EPMICMPCOD-479)",
+  "jiraMetadata": {
+    "issueId": "13983820",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-481"
+  }
+}
+

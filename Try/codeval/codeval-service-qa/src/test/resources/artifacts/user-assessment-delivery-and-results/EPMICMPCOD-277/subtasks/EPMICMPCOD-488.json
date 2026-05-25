@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-488",
+  "jiraId": "QA-TASK-US-012-02",
+  "parentStoryId": "EPMICMPCOD-277",
+  "title": "Prepare test users and assessment assignment data for profile and detail testing",
+  "summary": "Set up user accounts with assigned and unassigned assessments for profile and assessment detail validation.",
+  "description": "Prepare: at least two user accounts (User A and User B) with distinct profile data; one assessment assigned to User A but not User B; one assessment assigned to User B but not User A; an assessment with admin configuration fields that should be stripped from user responses; valid JWTs for User A and User B; expired and missing token variants. Ensure all prerequisite records are available in the test environment before execution.",
+  "testingType": "Test Data Preparation",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "2h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Given an authenticated user, when GET /api/profile is requested, then the service returns the profile data for the token identity only.",
+    "AC-2: Given an assessment assigned to the authenticated user, when GET /api/assessments/:id is requested, then the service returns the user-facing assessment details for that assignment.",
+    "AC-3: Given an assessment not assigned to the requesting user, when GET /api/assessments/:id is requested, then the service denies access and does not expose the assessment payload."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Profile responses must be resolved from the authenticated token identity rather than a caller-supplied user identifier.",
+    "BR-2: Assessment detail responses must exclude admin configuration fields that are not needed for user runtime execution."
+  ],
+  "dependencyMapping": "QA-TASK-US-012-01 (EPMICMPCOD-487)",
+  "jiraMetadata": {
+    "issueId": "13983836",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-488"
+  }
+}
+

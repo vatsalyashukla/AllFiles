@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+==============================================================
+  testng-crossbrowser.xml
+  Run with: mvn test -DsuiteXmlFile=testng-crossbrowser.xml
+==============================================================
+  Each <test> block runs the same Lesson18_CrossBrowser class
+  but passes a DIFFERENT "browser" parameter.
+  All three run SEQUENTIALLY by default.
+
+  To run them in PARALLEL (all at once), change:
+    parallel="tests"  and  thread-count="3"
+  on the <suite> tag.
+==============================================================
+-->
+<suite name="Cross-Browser Suite" verbose="1">
+
+    <test name="Chrome Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="org.example.lessons.Lesson18_CrossBrowser"/>
+        </classes>
+    </test>
+
+    <test name="Firefox Tests">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="org.example.lessons.Lesson18_CrossBrowser"/>
+        </classes>
+    </test>
+
+    <test name="Edge Tests">
+        <parameter name="browser" value="edge"/>
+        <classes>
+            <class name="org.example.lessons.Lesson18_CrossBrowser"/>
+        </classes>
+    </test>
+
+</suite>
+

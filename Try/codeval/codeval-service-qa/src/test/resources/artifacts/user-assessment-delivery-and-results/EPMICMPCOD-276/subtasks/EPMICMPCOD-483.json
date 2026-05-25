@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-483",
+  "jiraId": "QA-TASK-US-011-02",
+  "parentStoryId": "EPMICMPCOD-276",
+  "title": "Prepare user accounts and assessment assignments for dashboard testing",
+  "summary": "Set up user accounts with varied assessment assignments and attempt histories for dashboard validation.",
+  "description": "Prepare: at least two user accounts (User A and User B) with distinct assignment data; User A with multiple assessments in different states (not started, in progress, completed); User B with a separate set of assignments to confirm user scoping; assessments that include admin authoring fields in the backend to verify they are excluded from the dashboard response; valid JWTs for both users; expired and missing token variants for negative tests. Ensure all prerequisite records are available in the test environment before execution.",
+  "testingType": "Test Data Preparation",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "2h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Given an authenticated user, when GET /api/dashboard is requested, then the service returns only that user's assigned assessment summaries and prior attempt statuses.",
+    "AC-2: Given dashboard data is returned, when an assessment is listed, then the payload includes enough state to determine whether the user can start, resume, or review that assessment.",
+    "AC-3: Given a missing or invalid token, when GET /api/dashboard is requested, then the service rejects the request before resolving user assessment data."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Dashboard payloads must be scoped to the authenticated user identity only.",
+    "BR-2: Dashboard responses must not expose admin authoring or assignment-management fields."
+  ],
+  "dependencyMapping": "QA-TASK-US-011-01 (EPMICMPCOD-482)",
+  "jiraMetadata": {
+    "issueId": "13983844",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-483"
+  }
+}
+

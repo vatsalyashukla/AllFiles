@@ -1,0 +1,29 @@
+{
+  "subtaskId": "EPMICMPCOD-478",
+  "jiraId": "QA-TASK-US-002-04",
+  "parentStoryId": "EPMICMPCOD-268",
+  "title": "Validate JWT middleware execution order and role distinction rules",
+  "summary": "Verify business rules that JWT middleware runs before route handling and correctly distinguishes Admin vs User routes.",
+  "description": "Validate the two core business rules: (1) confirm JWT validation middleware intercepts every protected request before any route handler executes — test by sending invalid tokens to data-mutating endpoints and asserting no state change occurs; (2) confirm role distinction is enforced consistently — Admin-only routes must reject User-role JWTs with 403, not 401, to confirm the token is validated but role is insufficient. Document all route classifications tested.",
+  "testingType": "Business Rules Validation",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Protected routes validate JWT signature, expiry, and required role claims before executing business logic.",
+    "AC-2: Admin-only endpoints reject authenticated users whose role claim is not Admin."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Every protected API request must pass JWT validation middleware before route handling.",
+    "BR-2: Role enforcement must distinguish Admin-only routes from authenticated User routes."
+  ],
+  "dependencyMapping": "QA-TASK-US-002-02 (EPMICMPCOD-476)",
+  "jiraMetadata": {
+    "issueId": "13983816",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-478"
+  }
+}
+

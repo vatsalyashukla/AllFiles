@@ -1,0 +1,126 @@
+{
+  "userStoryId": "EPMICMPCOD-269",
+  "epicId": "EPMICMPCOD-259",
+  "epicName": "Team1-Authentication and Access Control",
+  "title": "Team1-Issue JWT Tokens for EPAM Accounts",
+  "summary": "Validate EPAM-domain credentials and issue JWT tokens for authenticated users.",
+  "description": "The system must authenticate users through company email credentials, reject non-EPAM identities, and issue signed JWT tokens with expiry metadata for successful logins.",
+  "story": "As a System, I want to authenticate EPAM-domain users and issue JWT tokens, so that protected APIs can trust verified identities.",
+  "actor": "System",
+  "priority": "Critical",
+  "storyPoints": 5,
+  "storyCategory": "DEV",
+  "status": "Open",
+  "labels": [],
+  "components": [
+    "JAN2026-JAVA-TEAM1"
+  ],
+  "acceptanceCriteria": [
+    {
+      "id": "AC-1",
+      "description": "The login flow accepts only company emails from the EPAM domain and rejects unsupported domains before token issuance."
+    },
+    {
+      "id": "AC-2",
+      "description": "A successful login returns a signed JWT containing user identity, role, and expiry claims."
+    },
+    {
+      "id": "AC-3",
+      "description": "Failed authentication attempts do not issue a JWT and return an authentication error response."
+    }
+  ],
+  "businessRules": [
+    {
+      "id": "BR-1",
+      "description": "Only EPAM-domain accounts are eligible for credential-based authentication."
+    },
+    {
+      "id": "BR-2",
+      "description": "Every issued JWT must include an expiry claim for session enforcement."
+    }
+  ],
+  "linkedSubtasks": {
+    "devSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-303",
+        "title": "Config Orchestrator with JIRA input",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-316",
+        "title": "Define Authentication API Contract",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-318",
+        "title": "Implement EPAM Domain Validation",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-322",
+        "title": "Implement Authentication Logic",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-325",
+        "title": "JWT Token Generation",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-326",
+        "title": "Implement Controller & Unit tests",
+        "status": "Closed"
+      }
+    ],
+    "qaSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-469",
+        "title": "Design test cases for EPAM domain login and JWT issuance",
+        "status": "In Progress",
+        "artifactPath": "subtasks/EPMICMPCOD-469.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-470",
+        "title": "Prepare test data for EPAM domain login scenarios",
+        "status": "In Progress",
+        "artifactPath": "subtasks/EPMICMPCOD-470.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-471",
+        "title": "Validate login API request/response and JWT token structure",
+        "status": "In Progress",
+        "artifactPath": "subtasks/EPMICMPCOD-471.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-472",
+        "title": "Validate EPAM domain restriction and JWT expiry enforcement",
+        "status": "In Progress",
+        "artifactPath": "subtasks/EPMICMPCOD-472.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-473",
+        "title": "Automate JWT issuance and EPAM domain validation tests",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-473.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-474",
+        "title": "Execute regression tests for existing authentication flows",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-474.json"
+      }
+    ]
+  },
+  "jiraMetadata": {
+    "issueType": "Story",
+    "issueId": "13956625",
+    "project": "EPMICMPCOD",
+    "projectName": "EPMICMPCODEVAL",
+    "sprint": "JAVA Team 1: Sprint 1",
+    "assignee": "jayanthi_nandini@epam.com",
+    "reporter": "jayanthi_nandini@epam.com",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-269",
+    "lastUpdated": "2026-05-04T05:35:41.498+0000"
+  }
+}
+

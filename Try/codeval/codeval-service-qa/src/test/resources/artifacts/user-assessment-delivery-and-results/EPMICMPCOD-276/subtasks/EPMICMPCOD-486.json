@@ -1,0 +1,28 @@
+{
+  "subtaskId": "EPMICMPCOD-486",
+  "jiraId": "QA-TASK-US-011-05",
+  "parentStoryId": "EPMICMPCOD-276",
+  "title": "Execute regression tests for dashboard and related user endpoints",
+  "summary": "Verify existing dashboard and related user endpoints are unaffected by recent changes.",
+  "description": "Run the regression suite for the user dashboard and related assessment summary endpoints to confirm their behaviour is unchanged after the dashboard service updates. Verify that the profile endpoint and assessment detail endpoints continue returning consistent data alongside the dashboard. Confirm that user scoping remains intact across all user-facing endpoints. Record any regressions and raise defects before story sign-off.",
+  "testingType": "Regression Testing",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "2h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Given an authenticated user, when GET /api/dashboard is requested, then the service returns only that user's assigned assessment summaries and prior attempt statuses.",
+    "AC-2: Given dashboard data is returned, when an assessment is listed, then the payload includes enough state to determine whether the user can start, resume, or review that assessment."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Dashboard payloads must be scoped to the authenticated user identity only."
+  ],
+  "dependencyMapping": "QA-TASK-US-011-03 (EPMICMPCOD-484)",
+  "jiraMetadata": {
+    "issueId": "13983850",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-486"
+  }
+}
+

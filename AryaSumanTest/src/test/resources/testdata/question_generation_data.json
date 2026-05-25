@@ -1,0 +1,19 @@
+{
+  "valid_request": {
+    "topic": "Arrays",
+    "sub_topic": "Sorting",
+    "difficulty": "Medium",
+    "test_case_count": 5
+  },
+  "missing_topic": {
+    "sub_topic": "Sorting",
+    "difficulty": "Medium",
+    "test_case_count": 5
+  },
+  "missing_difficulty": {
+    "topic": "Arrays",
+    "sub_topic": "Sorting",
+    "test_case_count": 5
+  }
+}
+

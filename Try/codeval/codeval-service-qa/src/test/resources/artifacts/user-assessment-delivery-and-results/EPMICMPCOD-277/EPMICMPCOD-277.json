@@ -1,0 +1,110 @@
+{
+  "userStoryId": "EPMICMPCOD-277",
+  "epicId": "EPMICMPCOD-263",
+  "epicName": "Team1-User Assessment Delivery and Results",
+  "title": "Team1-Return Profile and Authorized Assessment Details",
+  "summary": "Provide the authenticated user's profile and assessment detail payloads for assigned assessments only.",
+  "description": "The profile and assessment detail services must return the user's own profile data and the runtime view of a selected assessment only when the requesting user is authorized for that assessment.",
+  "story": "As a System, I want to return profile and authorized assessment details, so that users can see their identity context and open only assessments assigned to them.",
+  "actor": "System",
+  "priority": "High",
+  "storyPoints": 3,
+  "storyCategory": "DEV",
+  "status": "Closed",
+  "labels": [],
+  "components": [
+    "JAN2026-JAVA-TEAM1"
+  ],
+  "acceptanceCriteria": [
+    {
+      "id": "AC-1",
+      "description": "Given an authenticated user, when GET /api/profile is requested, then the service returns the profile data for the token identity only."
+    },
+    {
+      "id": "AC-2",
+      "description": "Given an assessment assigned to the authenticated user, when GET /api/assessments/:id is requested, then the service returns the user-facing assessment details for that assignment."
+    },
+    {
+      "id": "AC-3",
+      "description": "Given an assessment not assigned to the requesting user, when GET /api/assessments/:id is requested, then the service denies access and does not expose the assessment payload."
+    }
+  ],
+  "businessRules": [
+    {
+      "id": "BR-1",
+      "description": "Profile responses must be resolved from the authenticated token identity rather than a caller-supplied user identifier."
+    },
+    {
+      "id": "BR-2",
+      "description": "Assessment detail responses must exclude admin configuration fields that are not needed for user runtime execution."
+    }
+  ],
+  "linkedSubtasks": {
+    "devSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-324",
+        "title": "Run Orchestrator Agent for Jira input",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-333",
+        "title": "Define Profile & Assessment API Contract",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-334",
+        "title": "Implement Business Logic & Authorization",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-335",
+        "title": "Integrate APIs with Controller, Repository and Testing",
+        "status": "Closed"
+      }
+    ],
+    "qaSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-487",
+        "title": "Design test cases for profile and authorized assessment detail retrieval",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-487.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-488",
+        "title": "Prepare test users and assessment assignment data for profile and detail testing",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-488.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-489",
+        "title": "Validate GET /api/profile and GET /api/assessments/:id API responses",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-489.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-490",
+        "title": "Validate token-based profile resolution and admin field exclusion rules",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-490.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-491",
+        "title": "Execute regression tests for profile and assessment detail flows",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-491.json"
+      }
+    ]
+  },
+  "jiraMetadata": {
+    "issueType": "Story",
+    "issueId": "13956648",
+    "project": "EPMICMPCOD",
+    "projectName": "EPMICMPCODEVAL",
+    "sprint": "JAVA Team 1: Sprint 1",
+    "assignee": "sharikar_sneha@epam.com",
+    "reporter": "jayanthi_nandini@epam.com",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-277",
+    "lastUpdated": "2026-05-09T07:06:44.555+0000"
+  }
+}
+

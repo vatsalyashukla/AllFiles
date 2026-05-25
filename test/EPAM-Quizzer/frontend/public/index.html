@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Buzzer - WebRTC Backend</title>
+    
+    <!-- Modular CSS System -->
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="stylesheet" href="/css/typography.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/animations.css">
+    <link rel="stylesheet" href="/css/app-layout.css">
+    <link rel="stylesheet" href="/css/theme-toggle.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="app-header-content">
+                <div class="app-logo">
+                    <span>Quiz Buzzer</span>
+                </div>
+                <nav class="app-nav">
+                    <button id="changeServerBtn" class="btn btn-sm btn-ghost" style="margin-right: 10px; font-size: 12px;">Change Server</button>
+                    <a href="/landing.html" class="app-nav-link">← Back to Home</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <div class="app-content">
+                <!-- Role Selection Screen -->
+                <div id="roleScreen" class="screen active">
+                    <div class="content-card">
+                        <div class="screen-header">
+                            <h1 class="screen-title">Select Your Role</h1>
+                            <p class="screen-subtitle">Choose how you want to participate</p>
+                        </div>
+
+                        <div class="content-inner">
+                            <div class="button-group">
+                                <button id="hostBtn" class="btn btn-primary btn-lg">
+                                    <span>
+                                        <strong>Host</strong><br>
+                                        <small style="font-weight: 400; font-size: 12px;">Manage Quiz</small>
+                                    </span>
+                                </button>
+                                <button id="participantBtn" class="btn btn-secondary btn-lg">
+                                    <span>
+                                        <strong>Participant</strong><br>
+                                        <small style="font-weight: 400; font-size: 12px;">Take Quiz</small>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Name & Team Modal -->
+                <div id="nameTeamModal" class="modal-overlay" style="display: none;">
+                    <div class="modal-container">
+                        <div class="modal-content">
+                            <h2 class="modal-title">Enter Your Details</h2>
+                            <p class="modal-subtitle">Please provide your information to continue</p>
+                            
+                            <div class="modal-form">
+                                <div class="form-group">
+                                    <label for="modalNameInput" class="form-label">Your Name</label>
+                                    <input 
+                                        type="text" 
+                                        id="modalNameInput" 
+                                        class="modal-input" 
+                                        placeholder="Enter your name"
+                                        autocomplete="off"
+                                    />
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="modalTeamInput" class="form-label">Team Name (Optional)</label>
+                                    <input 
+                                        type="text" 
+                                        id="modalTeamInput" 
+                                        class="modal-input" 
+                                        placeholder="e.g., Team Alpha, Engineering, etc."
+                                        autocomplete="off"
+                                    />
+                                    <small class="form-hint">Leave blank if not part of a team</small>
+                                </div>
+                                
+                                <div class="modal-actions">
+                                    <button id="modalCancelBtn" class="btn btn-secondary">Cancel</button>
+                                    <button id="modalSubmitBtn" class="btn btn-primary">Continue</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Host Screen -->
+                <div id="hostScreen" class="screen">
+                    <div class="content-card">
+                        <div class="screen-header">
+                            <h1 class="screen-title">Host Control Panel</h1>
+                            <p class="screen-subtitle">Manage your quiz session</p>
+                        </div>
+
+                        <div class="content-inner">
+                            <!-- Room Information -->
+                            <div class="room-info">
+                                <div class="room-info-item">
+                                    <span class="room-info-label">Room ID</span>
+                                    <span class="room-info-value" id="hostRoomId">-</span>
+                                </div>
+                                <div class="room-info-item">
+                                    <span class="room-info-label">Host Name</span>
+                                    <span class="room-info-value" id="hostHostName">-</span>
+                                </div>
+                                <div class="room-info-item">
+                                    <span class="room-info-label">Status</span>
+                                    <span class="room-info-value" id="hostStatus">-</span>
+                                </div>
+                            </div>
+
+                            <!-- Start Button -->
+                            <button id="hostStartBtn" class="btn btn-primary btn-lg" style="width: 100%;">
+                                ▶ Start Round
+                            </button>
+
+                            <!-- Winner Display -->
+                            <div id="hostWinnerDisplay" class="winner-display" style="display: none;">
+                                <div class="winner-content">
+                                    <div class="winner-text">Winner Announced</div>
+                                    <div class="winner-name" id="hostWinnerName">-</div>
+                                </div>
+                            </div>
+
+                            <!-- Top 3 Participants Section -->
+                            <div class="form-section">
+                                <h3 class="form-section-title">Top 3 Participants</h3>
+                                <div id="hostTopThreeList" class="top-three-list">
+                                    <div class="empty-state">
+                                        <div class="empty-state-text">Waiting for participants to join...</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Participants Section -->
+                            <div class="form-section">
+                                <h3 class="form-section-title">All Participants</h3>
+                                <div id="hostParticipantsList" class="participants-list">
+                                    <div class="empty-state">
+                                        <div class="empty-state-icon">▶</div>
+                                        <div class="empty-state-text">No participants yet. Share the room ID!</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Back Button -->
+                            <button class="btn btn-ghost btn-lg" style="width: 100%; margin-top: 20px;" onclick="location.reload()">
+                                ← Back to Role Selection
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Participant Screen -->
+                <div id="participantScreen" class="screen">
+                    <div class="content-card">
+                        <div class="screen-header">
+                            <h1 class="screen-title">Participant Control</h1>
+                            <p class="screen-subtitle">Join a quiz and test your skills</p>
+                        </div>
+
+                        <div class="content-inner">
+                            <!-- Join Section -->
+                            <div id="joinSection" class="form-section">
+                                <h3 class="form-section-title">Join Quiz Room</h3>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label class="input-label">Room ID</label>
+                                        <input 
+                                            type="text" 
+                                            id="participantRoomIdInput" 
+                                            class="input-field" 
+                                            placeholder="Enter room ID"
+                                            maxlength="10"
+                                        >
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="input-label">Your Name</label>
+                                        <input 
+                                            type="text" 
+                                            id="participantNameInput" 
+                                            class="input-field" 
+                                            placeholder="Enter your name"
+                                            maxlength="50"
+                                        >
+                                    </div>
+                                </div>
+                                <button id="participantJoinBtn" class="btn btn-primary btn-lg" style="width: 100%;">
+                                    Join Room
+                                </button>
+                            </div>
+
+                            <!-- Buzzer Section -->
+                            <div id="buzzerSection" class="form-section" style="display: none;">
+                                <div class="status-bar">
+                                    <span class="status-label">Status:</span>
+                                    <span class="status-value" id="participantStatus">Ready</span>
+                                </div>
+
+                                <button id="participantBuzzBtn" class="buzz-button">
+                                    BUZZ!
+                                </button>
+
+                                <!-- Top 3 Participants for Participant View -->
+                                <div id="participantTopThreeList" class="top-three-list" style="margin-top: 30px;">
+                                    <h3 class="form-section-title">Top Buzzers</h3>
+                                    <div id="participantTopThreeContainer" class="top-three-container">
+                                        <div class="empty-state">
+                                            <div class="empty-state-text">Waiting for buzzes...</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="participantWinnerDisplay" class="winner-display" style="display: none;">
+                                    <div class="winner-content">
+                                        <div class="winner-emoji" id="winnerEmoji">★</div>
+                                        <div class="winner-text" id="winnerText">Waiting for host...</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Back Button -->
+                            <button class="btn btn-ghost btn-lg" style="width: 100%; margin-top: 20px;" onclick="location.reload()">
+                                ← Back to Role Selection
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Socket.IO Library -->
+    <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+    
+    <!-- Theme Toggle -->
+    <script src="/js/theme-toggle.js"></script>
+    
+    <!-- Application Scripts -->
+    <script type="module" src="/js/main.js"></script>
+</body>
+</html>

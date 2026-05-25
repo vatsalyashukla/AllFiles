@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-471",
+  "jiraId": "QA-TASK-US-001-03",
+  "parentStoryId": "EPMICMPCOD-269",
+  "title": "Validate login API request/response and JWT token structure",
+  "summary": "Execute API tests to verify login endpoint responses and validate JWT token payload structure.",
+  "description": "Validate the login API by testing HTTP request/response structure for all scenarios: verify HTTP 200 with signed JWT on valid EPAM login; verify HTTP 4xx rejection with no JWT for non-EPAM domains; verify JWT payload contains identity, role, and expiry claims; verify HTTP 401/403 with error body on failed authentication. Validate response schemas against the expected contract.",
+  "testingType": "API Testing",
+  "priority": "Major",
+  "status": "In Progress",
+  "originalEstimate": "4h",
+  "assigneeHint": "SDET",
+  "acceptanceCriteriaMapping": [
+    "AC-1: The login flow accepts only company emails from the EPAM domain and rejects unsupported domains before token issuance.",
+    "AC-2: A successful login returns a signed JWT containing user identity, role, and expiry claims.",
+    "AC-3: Failed authentication attempts do not issue a JWT and return an authentication error response."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Only EPAM-domain accounts are eligible for credential-based authentication.",
+    "BR-2: Every issued JWT must include an expiry claim for session enforcement."
+  ],
+  "dependencyMapping": "QA-TASK-US-001-02 (EPMICMPCOD-470)",
+  "jiraMetadata": {
+    "issueId": "13983805",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-471"
+  }
+}
+

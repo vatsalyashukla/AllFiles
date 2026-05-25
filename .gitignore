@@ -1,0 +1,50 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Java / Maven / Gradle build outputs
+**/target/
+**/build/
+**/out/
+**/.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node / frontend dependencies and builds
+**/node_modules/
+**/dist/
+**/.next/
+**/.nuxt/
+
+# Python caches / virtual envs
+**/__pycache__/
+*.pyc
+**/.venv/
+**/venv/
+
+# Test / report artifacts
+**/allure-results/
+**/allure-report/
+**/surefire-reports/
+**/failsafe-reports/
+**/coverage/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Local environment files
+.env
+.env.*
+*.local
+

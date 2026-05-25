@@ -1,0 +1,29 @@
+{
+  "subtaskId": "EPMICMPCOD-485",
+  "jiraId": "QA-TASK-US-011-04",
+  "parentStoryId": "EPMICMPCOD-276",
+  "title": "Validate user scoping and admin field exclusion business rules on dashboard",
+  "summary": "Verify business rules that dashboard is user-scoped and does not expose admin authoring or assignment-management fields.",
+  "description": "Validate both business rules: (1) user scoping — attempt to access dashboard data for another user by manipulating request params or headers and assert the system ignores it, returning data only for the token identity; confirm User A cannot see User B's assessments regardless of request manipulation; (2) admin field exclusion — enumerate known admin authoring and assignment-management fields (e.g., createdBy, assignedBy, gradingRubric, internalNotes) and assert none appear in the dashboard response payload. Use a defined allowlist schema to catch unexpected field leakage.",
+  "testingType": "Business Rules Validation",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Given an authenticated user, when GET /api/dashboard is requested, then the service returns only that user's assigned assessment summaries and prior attempt statuses.",
+    "AC-2: Given dashboard data is returned, when an assessment is listed, then the payload includes enough state to determine whether the user can start, resume, or review that assessment."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Dashboard payloads must be scoped to the authenticated user identity only.",
+    "BR-2: Dashboard responses must not expose admin authoring or assignment-management fields."
+  ],
+  "dependencyMapping": "QA-TASK-US-011-02 (EPMICMPCOD-483)",
+  "jiraMetadata": {
+    "issueId": "13983848",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-485"
+  }
+}
+

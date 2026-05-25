@@ -1,0 +1,15 @@
+{
+  "valid_custom_input": {
+    "problem_statement": "Given an array of integers, return the two indices that sum to a target value.",
+    "solution_code": "public int[] twoSum(int[] nums, int target) { Map<Integer,Integer> map = new HashMap<>(); for(int i=0; i<nums.length; i++) { int comp = target - nums[i]; if(map.containsKey(comp)) return new int[]{map.get(comp), i}; map.put(nums[i], i); } return new int[]{}; }"
+  },
+  "non_executable_code": {
+    "problem_statement": "Sort an array of integers.",
+    "solution_code": "public int[] sort(int[] arr { Arrays.sort(arr) return arr }"
+  },
+  "missing_problem_statement": {
+    "problem_statement": "",
+    "solution_code": "public int[] solve(int[] a) { return a; }"
+  }
+}
+

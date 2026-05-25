@@ -1,0 +1,110 @@
+{
+  "userStoryId": "EPMICMPCOD-276",
+  "epicId": "EPMICMPCOD-263",
+  "epicName": "Team1-User Assessment Delivery and Results",
+  "title": "Team1-Serve User Dashboard Assessment Summaries",
+  "summary": "Return the authenticated user's dashboard with assigned assessments and completion history.",
+  "description": "The dashboard service must assemble user-scoped assessment summaries, attempt history, and status information needed for a user to identify what can be started, resumed, or reviewed from the landing page.",
+  "story": "As a System, I want to return user-scoped dashboard summaries, so that an authenticated user can see assigned assessments and prior attempts without accessing unrelated data.",
+  "actor": "System",
+  "priority": "High",
+  "storyPoints": 3,
+  "storyCategory": "DEV",
+  "status": "Open",
+  "labels": [],
+  "components": [
+    "JAN2026-JAVA-TEAM1"
+  ],
+  "acceptanceCriteria": [
+    {
+      "id": "AC-1",
+      "description": "Given an authenticated user, when GET /api/dashboard is requested, then the service returns only that user's assigned assessment summaries and prior attempt statuses."
+    },
+    {
+      "id": "AC-2",
+      "description": "Given dashboard data is returned, when an assessment is listed, then the payload includes enough state to determine whether the user can start, resume, or review that assessment."
+    },
+    {
+      "id": "AC-3",
+      "description": "Given a missing or invalid token, when GET /api/dashboard is requested, then the service rejects the request before resolving user assessment data."
+    }
+  ],
+  "businessRules": [
+    {
+      "id": "BR-1",
+      "description": "Dashboard payloads must be scoped to the authenticated user identity only."
+    },
+    {
+      "id": "BR-2",
+      "description": "Dashboard responses must not expose admin authoring or assignment-management fields."
+    }
+  ],
+  "linkedSubtasks": {
+    "devSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-317",
+        "title": "Config orchestrator with Jira input",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-320",
+        "title": "Define the GET /api/dashboard API contract and response structure.",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-321",
+        "title": "Implement domain modeling and repository queries.",
+        "status": "Closed"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-323",
+        "title": "Build core business logic and expose API endpoint.",
+        "status": "Closed"
+      }
+    ],
+    "qaSubtasks": [
+      {
+        "subtaskId": "EPMICMPCOD-482",
+        "title": "Design test cases for user dashboard assessment summary endpoint",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-482.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-483",
+        "title": "Prepare user accounts and assessment assignments for dashboard testing",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-483.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-484",
+        "title": "Validate GET /api/dashboard responses for user scoping and attempt state",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-484.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-485",
+        "title": "Validate user scoping and admin field exclusion business rules on dashboard",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-485.json"
+      },
+      {
+        "subtaskId": "EPMICMPCOD-486",
+        "title": "Execute regression tests for dashboard and related user endpoints",
+        "status": "Open",
+        "artifactPath": "subtasks/EPMICMPCOD-486.json"
+      }
+    ]
+  },
+  "jiraMetadata": {
+    "issueType": "Story",
+    "issueId": "13956647",
+    "project": "EPMICMPCOD",
+    "projectName": "EPMICMPCODEVAL",
+    "sprint": "JAVA Team 1: Sprint 1",
+    "assignee": "animesh_kumar2@epam.com",
+    "reporter": "jayanthi_nandini@epam.com",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-276",
+    "lastUpdated": "2026-05-11T00:00:00.000+0000"
+  }
+}
+

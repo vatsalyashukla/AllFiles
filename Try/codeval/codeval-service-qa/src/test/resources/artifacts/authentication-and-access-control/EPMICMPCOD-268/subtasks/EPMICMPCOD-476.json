@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-476",
+  "jiraId": "QA-TASK-US-002-02",
+  "parentStoryId": "EPMICMPCOD-268",
+  "title": "Prepare JWT tokens and user accounts for role authorization testing",
+  "summary": "Create valid and invalid JWT token sets and user accounts for role authorization testing.",
+  "description": "Prepare the following datasets: valid JWT tokens for Admin role, valid JWT tokens for User role, JWTs with missing role claim, expired JWTs, JWTs with tampered signatures, requests with no Authorization header, and requests with malformed Bearer token format. Set up test user accounts in the environment with corresponding Admin and User role assignments.",
+  "testingType": "Test Data Preparation",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Protected routes validate JWT signature, expiry, and required role claims before executing business logic.",
+    "AC-2: Admin-only endpoints reject authenticated users whose role claim is not Admin.",
+    "AC-3: Authenticated user routes reject requests with missing, expired, or invalid JWT tokens."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Every protected API request must pass JWT validation middleware before route handling.",
+    "BR-2: Role enforcement must distinguish Admin-only routes from authenticated User routes."
+  ],
+  "dependencyMapping": "QA-TASK-US-002-01 (EPMICMPCOD-475)",
+  "jiraMetadata": {
+    "issueId": "13983814",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-476"
+  }
+}
+

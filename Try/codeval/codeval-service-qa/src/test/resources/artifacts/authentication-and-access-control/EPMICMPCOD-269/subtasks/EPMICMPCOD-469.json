@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-469",
+  "jiraId": "QA-TASK-US-001-01",
+  "parentStoryId": "EPMICMPCOD-269",
+  "title": "Design test cases for EPAM domain login and JWT issuance",
+  "summary": "Create positive, negative, and edge test cases covering EPAM domain validation and JWT token issuance.",
+  "description": "Design comprehensive test cases for the login endpoint covering: valid EPAM domain email login, non-EPAM domain rejection, successful JWT structure validation, failed authentication error response, and boundary email format cases. Each test case must map to a specific acceptance criterion and include expected request/response details.",
+  "testingType": "Test Design",
+  "priority": "Major",
+  "status": "In Progress",
+  "originalEstimate": "4h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: The login flow accepts only company emails from the EPAM domain and rejects unsupported domains before token issuance.",
+    "AC-2: A successful login returns a signed JWT containing user identity, role, and expiry claims.",
+    "AC-3: Failed authentication attempts do not issue a JWT and return an authentication error response."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Only EPAM-domain accounts are eligible for credential-based authentication.",
+    "BR-2: Every issued JWT must include an expiry claim for session enforcement."
+  ],
+  "dependencyMapping": "None",
+  "jiraMetadata": {
+    "issueId": "13983802",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-469"
+  }
+}
+

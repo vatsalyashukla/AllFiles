@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-484",
+  "jiraId": "QA-TASK-US-011-03",
+  "parentStoryId": "EPMICMPCOD-276",
+  "title": "Validate GET /api/dashboard responses for user scoping and attempt state",
+  "summary": "Execute API tests verifying dashboard returns user-scoped assessment summaries with correct attempt state.",
+  "description": "Execute the following API validations: (1) GET /api/dashboard with User A JWT — assert response contains only User A's assigned assessments and prior attempt statuses, not User B's data; (2) GET /api/dashboard with User B JWT — assert response contains only User B's assignments confirming user scoping; (3) for each assessment in the response, assert the payload includes status fields (not_started, in_progress, completed) sufficient to determine start/resume/review actions; (4) GET /api/dashboard with missing Authorization header — assert rejection with 401; (5) GET /api/dashboard with expired or invalid JWT — assert rejection before resolving user data. Validate response schemas.",
+  "testingType": "API Testing",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "4h",
+  "assigneeHint": "SDET",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Given an authenticated user, when GET /api/dashboard is requested, then the service returns only that user's assigned assessment summaries and prior attempt statuses.",
+    "AC-2: Given dashboard data is returned, when an assessment is listed, then the payload includes enough state to determine whether the user can start, resume, or review that assessment.",
+    "AC-3: Given a missing or invalid token, when GET /api/dashboard is requested, then the service rejects the request before resolving user assessment data."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Dashboard payloads must be scoped to the authenticated user identity only.",
+    "BR-2: Dashboard responses must not expose admin authoring or assignment-management fields."
+  ],
+  "dependencyMapping": "QA-TASK-US-011-02 (EPMICMPCOD-483)",
+  "jiraMetadata": {
+    "issueId": "13983846",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-484"
+  }
+}
+

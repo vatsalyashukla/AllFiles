@@ -1,0 +1,4032 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>CodeVal Service QA — Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">BDD Test Execution Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">May 15, 2026 03:08:28 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">@TC-268-006</a><a class="dropdown-item" href="#">@TC-268-023</a><a class="dropdown-item" href="#">@sanity</a><a class="dropdown-item" href="#">@US-EPMICMPCOD-268</a><a class="dropdown-item" href="#">@TC-268-026</a><a class="dropdown-item" href="#">@TC-268-021</a><a class="dropdown-item" href="#">@TC-268-029</a><a class="dropdown-item" href="#">@TC-268-036</a><a class="dropdown-item" href="#">@TC-268-009</a><a class="dropdown-item" href="#">@TC-268-042</a><a class="dropdown-item" href="#">@TC-268-019</a><a class="dropdown-item" href="#">@TC-268-046</a><a class="dropdown-item" href="#">@TC-268-033</a><a class="dropdown-item" href="#">@TC-268-048</a><a class="dropdown-item" href="#">@TC-268-049</a><a class="dropdown-item" href="#">@TC-268-030</a><a class="dropdown-item" href="#">@feature:role-authorization</a><a class="dropdown-item" href="#">@TC-268-043</a><a class="dropdown-item" href="#">@TC-268-031</a><a class="dropdown-item" href="#">@TC-268-018</a><a class="dropdown-item" href="#">@TC-268-020</a><a class="dropdown-item" href="#">@TC-268-034</a><a class="dropdown-item" href="#">@TC-268-044</a><a class="dropdown-item" href="#">@TC-268-004</a><a class="dropdown-item" href="#">@TC-268-005</a><a class="dropdown-item" href="#">@TC-268-007</a><a class="dropdown-item" href="#">@TC-268-035</a><a class="dropdown-item" href="#">@TC-268-001</a><a class="dropdown-item" href="#">@TC-268-032</a><a class="dropdown-item" href="#">@regression</a><a class="dropdown-item" href="#">@TC-268-008</a><a class="dropdown-item" href="#">@TC-268-002</a><a class="dropdown-item" href="#">@TC-268-027</a><a class="dropdown-item" href="#">@TC-268-047</a><a class="dropdown-item" href="#">@smoke</a><a class="dropdown-item" href="#">@TC-268-037</a><a class="dropdown-item" href="#">@AuthenticationAndAccessControl</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag="@US-EPMICMPCOD-268 @smoke @feature:role-authorization @AuthenticationAndAccessControl @TC-268-001"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-001 Valid JWT on GET /api/v1/profile returns 200</p>
+            <p class="text-sm">
+              <span>3:08:29 pm</span> / <span>00:00:00:559</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-001 Valid JWT on GET /api/v1/profile returns 200</h5>
+<span class='badge badge-success'>05.15.2026 3:08:29 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-default'>00:00:00:559</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@smoke</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@TC-268-001</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:30 pm</td>
+        <td>
+          Scenario PASSED: TC-268-001 Valid JWT on GET /api/v1/profile returns 200
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag="@US-EPMICMPCOD-268 @feature:role-authorization @TC-268-002 @AuthenticationAndAccessControl @sanity"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200</p>
+            <p class="text-sm">
+              <span>3:08:30 pm</span> / <span>00:00:00:224</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200</h5>
+<span class='badge badge-success'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-default'>00:00:00:224</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@TC-268-002</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@sanity</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:30 pm</td>
+        <td>
+          Scenario PASSED: TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-004 @feature:role-authorization @AuthenticationAndAccessControl @sanity"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-004 Missing Authorization on profile returns 401</p>
+            <p class="text-sm">
+              <span>3:08:30 pm</span> / <span>00:00:00:105</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-004 Missing Authorization on profile returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-default'>00:00:00:105</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-004</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@sanity</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:30 pm</td>
+        <td>
+          Scenario PASSED: TC-268-004 Missing Authorization on profile returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-005 @feature:role-authorization @AuthenticationAndAccessControl @sanity"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-005 Expired JWT on dashboard returns 401</p>
+            <p class="text-sm">
+              <span>3:08:30 pm</span> / <span>00:00:00:129</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-005 Expired JWT on dashboard returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-default'>00:00:00:129</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-005</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@sanity</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:30 pm</td>
+        <td>
+          Scenario PASSED: TC-268-005 Expired JWT on dashboard returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-006 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-006 Tampered JWT signature on profile returns 401</p>
+            <p class="text-sm">
+              <span>3:08:30 pm</span> / <span>00:00:00:237</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-006 Tampered JWT signature on profile returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:30 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-default'>00:00:00:237</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-006</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:31 pm</td>
+        <td>
+          Scenario PASSED: TC-268-006 Tampered JWT signature on profile returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-007 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-007 Malformed JWT on dashboard returns 401</p>
+            <p class="text-sm">
+              <span>3:08:31 pm</span> / <span>00:00:00:099</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-007 Malformed JWT on dashboard returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-default'>00:00:00:099</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-007</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:31 pm</td>
+        <td>
+          Scenario PASSED: TC-268-007 Malformed JWT on dashboard returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-008 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-008 alg=none JWT attack on profile returns 401</p>
+            <p class="text-sm">
+              <span>3:08:31 pm</span> / <span>00:00:00:131</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-008 alg=none JWT attack on profile returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-default'>00:00:00:131</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-008</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:31 pm</td>
+        <td>
+          Scenario PASSED: TC-268-008 alg=none JWT attack on profile returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-009 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-009 Tampered role claim in JWT returns 401</p>
+            <p class="text-sm">
+              <span>3:08:31 pm</span> / <span>00:00:00:223</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-009 Tampered role claim in JWT returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-default'>00:00:00:223</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-009</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:31 pm</td>
+        <td>
+          Scenario PASSED: TC-268-009 Tampered role claim in JWT returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-018 @feature:role-authorization @AuthenticationAndAccessControl @sanity"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-018 Admin POST /api/v1/assessments returns 201</p>
+            <p class="text-sm">
+              <span>3:08:31 pm</span> / <span>00:00:00:219</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-018 Admin POST /api/v1/assessments returns 201</h5>
+<span class='badge badge-success'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-default'>00:00:00:219</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-018</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@sanity</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:31 pm</td>
+        <td>
+          Scenario PASSED: TC-268-018 Admin POST /api/v1/assessments returns 201
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-019 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-019 User POST /api/v1/assessments returns 403</p>
+            <p class="text-sm">
+              <span>3:08:31 pm</span> / <span>00:00:00:233</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-019 User POST /api/v1/assessments returns 403</h5>
+<span class='badge badge-success'>05.15.2026 3:08:31 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-default'>00:00:00:233</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-019</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:32 pm</td>
+        <td>
+          Scenario PASSED: TC-268-019 User POST /api/v1/assessments returns 403
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @TC-268-020 @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-020 User PUT /api/v1/assessments returns 403</p>
+            <p class="text-sm">
+              <span>3:08:32 pm</span> / <span>00:00:00:207</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-020 User PUT /api/v1/assessments returns 403</h5>
+<span class='badge badge-success'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-default'>00:00:00:207</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@TC-268-020</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:32 pm</td>
+        <td>
+          Scenario PASSED: TC-268-020 User PUT /api/v1/assessments returns 403
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-021 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-021 User DELETE /api/v1/assessments returns 403</p>
+            <p class="text-sm">
+              <span>3:08:32 pm</span> / <span>00:00:00:222</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-021 User DELETE /api/v1/assessments returns 403</h5>
+<span class='badge badge-success'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-default'>00:00:00:222</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-021</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:32 pm</td>
+        <td>
+          Scenario PASSED: TC-268-021 User DELETE /api/v1/assessments returns 403
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @AuthenticationAndAccessControl @TC-268-023"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-023 Admin can access user route (profile)</p>
+            <p class="text-sm">
+              <span>3:08:32 pm</span> / <span>00:00:00:213</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-023 Admin can access user route (profile)</h5>
+<span class='badge badge-success'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-default'>00:00:00:213</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@TC-268-023</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:32 pm</td>
+        <td>
+          Scenario PASSED: TC-268-023 Admin can access user route (profile)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-026 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-026 User PUT assessment — no mutation</p>
+            <p class="text-sm">
+              <span>3:08:32 pm</span> / <span>00:00:00:229</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-026 User PUT assessment — no mutation</h5>
+<span class='badge badge-success'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-default'>00:00:00:229</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-026</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:32 pm</td>
+        <td>
+          Scenario PASSED: TC-268-026 User PUT assessment — no mutation
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="15"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-027 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-027 Missing JWT on DELETE assessment — not deleted</p>
+            <p class="text-sm">
+              <span>3:08:32 pm</span> / <span>00:00:00:098</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-027 Missing JWT on DELETE assessment — not deleted</h5>
+<span class='badge badge-success'>05.15.2026 3:08:32 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-default'>00:00:00:098</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-027</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:33 pm</td>
+        <td>
+          Scenario PASSED: TC-268-027 Missing JWT on DELETE assessment — not deleted
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="16"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-029 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-029 Profile without token is protected (401)</p>
+            <p class="text-sm">
+              <span>3:08:33 pm</span> / <span>00:00:00:100</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-029 Profile without token is protected (401)</h5>
+<span class='badge badge-success'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-default'>00:00:00:100</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-029</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:33 pm</td>
+        <td>
+          Scenario PASSED: TC-268-029 Profile without token is protected (401)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="17"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @TC-268-030 @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-030 Dashboard without token is protected (401)</p>
+            <p class="text-sm">
+              <span>3:08:33 pm</span> / <span>00:00:00:103</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-030 Dashboard without token is protected (401)</h5>
+<span class='badge badge-success'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-default'>00:00:00:103</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@TC-268-030</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:33 pm</td>
+        <td>
+          Scenario PASSED: TC-268-030 Dashboard without token is protected (401)
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @TC-268-031 @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-031 Unassigned assessment returns 403</p>
+            <p class="text-sm">
+              <span>3:08:33 pm</span> / <span>00:00:00:228</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-031 Unassigned assessment returns 403</h5>
+<span class='badge badge-success'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-default'>00:00:00:228</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@TC-268-031</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:33 pm</td>
+        <td>
+          Scenario PASSED: TC-268-031 Unassigned assessment returns 403
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-032 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-032 POST assessments without token returns 401</p>
+            <p class="text-sm">
+              <span>3:08:33 pm</span> / <span>00:00:00:095</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-032 POST assessments without token returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-default'>00:00:00:095</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-032</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:33 pm</td>
+        <td>
+          Scenario PASSED: TC-268-032 POST assessments without token returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @AuthenticationAndAccessControl @TC-268-033"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-033 Admin DELETE assessment succeeds</p>
+            <p class="text-sm">
+              <span>3:08:33 pm</span> / <span>00:00:00:212</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-033 Admin DELETE assessment succeeds</h5>
+<span class='badge badge-success'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-default'>00:00:00:212</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@TC-268-033</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:33 pm</td>
+        <td>
+          Scenario PASSED: TC-268-033 Admin DELETE assessment succeeds
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @AuthenticationAndAccessControl @TC-268-034"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-034 No Bearer prefix returns 401</p>
+            <p class="text-sm">
+              <span>3:08:33 pm</span> / <span>00:00:00:201</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-034 No Bearer prefix returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-default'>00:00:00:201</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@TC-268-034</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:33 pm</td>
+        <td>
+          Scenario PASSED: TC-268-034 No Bearer prefix returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="22"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @TC-268-035 @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-035 Empty Bearer value returns 401</p>
+            <p class="text-sm">
+              <span>3:08:33 pm</span> / <span>00:00:00:099</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-035 Empty Bearer value returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:33 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-default'>00:00:00:099</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@TC-268-035</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:34 pm</td>
+        <td>
+          Scenario PASSED: TC-268-035 Empty Bearer value returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="23"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @TC-268-036 @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-036 Whitespace-only Bearer returns 401</p>
+            <p class="text-sm">
+              <span>3:08:34 pm</span> / <span>00:00:00:104</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-036 Whitespace-only Bearer returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-default'>00:00:00:104</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@TC-268-036</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:34 pm</td>
+        <td>
+          Scenario PASSED: TC-268-036 Whitespace-only Bearer returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="24"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-037 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-037 Basic auth scheme returns 401</p>
+            <p class="text-sm">
+              <span>3:08:34 pm</span> / <span>00:00:00:110</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-037 Basic auth scheme returns 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-default'>00:00:00:110</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-037</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:34 pm</td>
+        <td>
+          Scenario PASSED: TC-268-037 Basic auth scheme returns 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="25"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @TC-268-042 @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-042 User on DELETE assessment is 403 not 401</p>
+            <p class="text-sm">
+              <span>3:08:34 pm</span> / <span>00:00:00:201</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-042 User on DELETE assessment is 403 not 401</h5>
+<span class='badge badge-success'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-default'>00:00:00:201</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@TC-268-042</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:34 pm</td>
+        <td>
+          Scenario PASSED: TC-268-042 User on DELETE assessment is 403 not 401
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="26"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-043 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-043 Tampered JWT on user route is 401 not 403</p>
+            <p class="text-sm">
+              <span>3:08:34 pm</span> / <span>00:00:00:215</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-043 Tampered JWT on user route is 401 not 403</h5>
+<span class='badge badge-success'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-default'>00:00:00:215</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-043</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:34 pm</td>
+        <td>
+          Scenario PASSED: TC-268-043 Tampered JWT on user route is 401 not 403
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="27"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @AuthenticationAndAccessControl @TC-268-044"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-044 401 response body has structured error</p>
+            <p class="text-sm">
+              <span>3:08:34 pm</span> / <span>00:00:00:105</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-044 401 response body has structured error</h5>
+<span class='badge badge-success'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-default'>00:00:00:105</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@TC-268-044</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:34 pm</td>
+        <td>
+          Scenario PASSED: TC-268-044 401 response body has structured error
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="28"
+          author=""
+          tag="@US-EPMICMPCOD-268 @regression @feature:role-authorization @TC-268-046 @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-046 Expired JWT error response contract</p>
+            <p class="text-sm">
+              <span>3:08:34 pm</span> / <span>00:00:00:099</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-046 Expired JWT error response contract</h5>
+<span class='badge badge-success'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-default'>00:00:00:099</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@TC-268-046</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:34 pm</td>
+        <td>
+          Scenario PASSED: TC-268-046 Expired JWT error response contract
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="29"
+          author=""
+          tag="@US-EPMICMPCOD-268 @feature:role-authorization @TC-268-047 @AuthenticationAndAccessControl @sanity"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-047 E2E Admin login then admin route returns 201</p>
+            <p class="text-sm">
+              <span>3:08:34 pm</span> / <span>00:00:00:220</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-047 E2E Admin login then admin route returns 201</h5>
+<span class='badge badge-success'>05.15.2026 3:08:34 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:35 pm</span>
+<span class='badge badge-default'>00:00:00:220</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@TC-268-047</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span>
+<span class="badge badge-pill badge-default">@sanity</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:35 pm</td>
+        <td>
+          Scenario PASSED: TC-268-047 E2E Admin login then admin route returns 201
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="30"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-048 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-048 E2E User login then dashboard returns 200</p>
+            <p class="text-sm">
+              <span>3:08:35 pm</span> / <span>00:00:00:229</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-048 E2E User login then dashboard returns 200</h5>
+<span class='badge badge-success'>05.15.2026 3:08:35 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:35 pm</span>
+<span class='badge badge-default'>00:00:00:229</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=30</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-048</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:35 pm</td>
+        <td>
+          Scenario PASSED: TC-268-048 E2E User login then dashboard returns 200
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="31"
+          author=""
+          tag="@US-EPMICMPCOD-268 @TC-268-049 @regression @feature:role-authorization @AuthenticationAndAccessControl"
+          device="">
+          <div class="test-detail">
+            <p class="name">TC-268-049 Existing user routes still protected after middleware changes</p>
+            <p class="text-sm">
+              <span>3:08:35 pm</span> / <span>00:00:00:093</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC-268-049 Existing user routes still protected after middleware changes</h5>
+<span class='badge badge-success'>05.15.2026 3:08:35 pm</span>
+<span class='badge badge-danger'>05.15.2026 3:08:35 pm</span>
+<span class='badge badge-default'>00:00:00:093</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=31</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">@US-EPMICMPCOD-268</span>
+<span class="badge badge-pill badge-default">@TC-268-049</span>
+<span class="badge badge-pill badge-default">@regression</span>
+<span class="badge badge-pill badge-default">@feature:role-authorization</span>
+<span class="badge badge-pill badge-default">@AuthenticationAndAccessControl</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>3:08:35 pm</td>
+        <td>
+          Scenario PASSED: TC-268-049 Existing user routes still protected after middleware changes
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">37</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-006</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-006</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>TC-268-006 Tampered JWT signature on profile returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-023</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-023</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>TC-268-023 Admin can access user route (profile)</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>5</span>
+</span>
+<p class="name">@sanity</p>
+<p class="duration text-sm">5 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@sanity</h4>
+<span status="pass" class='badge log pass-bg'>5 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>TC-268-004 Missing Authorization on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>TC-268-005 Expired JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>TC-268-018 Admin POST /api/v1/assessments returns 201</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>TC-268-047 E2E Admin login then admin route returns 201</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>31</span>
+</span>
+<p class="name">@US-EPMICMPCOD-268</p>
+<p class="duration text-sm">31 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@US-EPMICMPCOD-268</h4>
+<span status="pass" class='badge log pass-bg'>31 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>TC-268-001 Valid JWT on GET /api/v1/profile returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>TC-268-004 Missing Authorization on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>TC-268-005 Expired JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>TC-268-006 Tampered JWT signature on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>TC-268-007 Malformed JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>TC-268-008 alg=none JWT attack on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>TC-268-009 Tampered role claim in JWT returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>TC-268-018 Admin POST /api/v1/assessments returns 201</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>TC-268-019 User POST /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>TC-268-020 User PUT /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>TC-268-021 User DELETE /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>TC-268-023 Admin can access user route (profile)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>TC-268-026 User PUT assessment — no mutation</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>TC-268-027 Missing JWT on DELETE assessment — not deleted</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>TC-268-029 Profile without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>TC-268-030 Dashboard without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>TC-268-031 Unassigned assessment returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>TC-268-032 POST assessments without token returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>TC-268-033 Admin DELETE assessment succeeds</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>TC-268-034 No Bearer prefix returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>TC-268-035 Empty Bearer value returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>TC-268-036 Whitespace-only Bearer returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>TC-268-037 Basic auth scheme returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>TC-268-042 User on DELETE assessment is 403 not 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>TC-268-043 Tampered JWT on user route is 401 not 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>TC-268-044 401 response body has structured error</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>TC-268-046 Expired JWT error response contract</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>TC-268-047 E2E Admin login then admin route returns 201</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>TC-268-048 E2E User login then dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>TC-268-049 Existing user routes still protected after middleware changes</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-026</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-026</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>TC-268-026 User PUT assessment — no mutation</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-021</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-021</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>TC-268-021 User DELETE /api/v1/assessments returns 403</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-029</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-029</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>TC-268-029 Profile without token is protected (401)</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-036</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-036</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>TC-268-036 Whitespace-only Bearer returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-009</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-009</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>TC-268-009 Tampered role claim in JWT returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-042</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-042</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>TC-268-042 User on DELETE assessment is 403 not 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-019</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-019</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>TC-268-019 User POST /api/v1/assessments returns 403</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-046</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-046</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>TC-268-046 Expired JWT error response contract</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-033</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-033</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>TC-268-033 Admin DELETE assessment succeeds</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-048</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-048</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>TC-268-048 E2E User login then dashboard returns 200</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-049</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-049</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>TC-268-049 Existing user routes still protected after middleware changes</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-030</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-030</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>TC-268-030 Dashboard without token is protected (401)</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>31</span>
+</span>
+<p class="name">@feature:role-authorization</p>
+<p class="duration text-sm">31 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@feature:role-authorization</h4>
+<span status="pass" class='badge log pass-bg'>31 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>TC-268-001 Valid JWT on GET /api/v1/profile returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>TC-268-004 Missing Authorization on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>TC-268-005 Expired JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>TC-268-006 Tampered JWT signature on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>TC-268-007 Malformed JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>TC-268-008 alg=none JWT attack on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>TC-268-009 Tampered role claim in JWT returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>TC-268-018 Admin POST /api/v1/assessments returns 201</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>TC-268-019 User POST /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>TC-268-020 User PUT /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>TC-268-021 User DELETE /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>TC-268-023 Admin can access user route (profile)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>TC-268-026 User PUT assessment — no mutation</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>TC-268-027 Missing JWT on DELETE assessment — not deleted</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>TC-268-029 Profile without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>TC-268-030 Dashboard without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>TC-268-031 Unassigned assessment returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>TC-268-032 POST assessments without token returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>TC-268-033 Admin DELETE assessment succeeds</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>TC-268-034 No Bearer prefix returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>TC-268-035 Empty Bearer value returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>TC-268-036 Whitespace-only Bearer returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>TC-268-037 Basic auth scheme returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>TC-268-042 User on DELETE assessment is 403 not 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>TC-268-043 Tampered JWT on user route is 401 not 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>TC-268-044 401 response body has structured error</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>TC-268-046 Expired JWT error response contract</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>TC-268-047 E2E Admin login then admin route returns 201</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>TC-268-048 E2E User login then dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>TC-268-049 Existing user routes still protected after middleware changes</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-043</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-043</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>TC-268-043 Tampered JWT on user route is 401 not 403</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-031</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-031</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>TC-268-031 Unassigned assessment returns 403</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-018</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-018</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>TC-268-018 Admin POST /api/v1/assessments returns 201</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-020</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-020</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>TC-268-020 User PUT /api/v1/assessments returns 403</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-034</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-034</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>TC-268-034 No Bearer prefix returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-044</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-044</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>TC-268-044 401 response body has structured error</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-004</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-004</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>TC-268-004 Missing Authorization on profile returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-005</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-005</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>TC-268-005 Expired JWT on dashboard returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-007</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-007</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>TC-268-007 Malformed JWT on dashboard returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-035</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-035</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>TC-268-035 Empty Bearer value returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-001</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-001</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>TC-268-001 Valid JWT on GET /api/v1/profile returns 200</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-032</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-032</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>TC-268-032 POST assessments without token returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>25</span>
+</span>
+<p class="name">@regression</p>
+<p class="duration text-sm">25 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@regression</h4>
+<span status="pass" class='badge log pass-bg'>25 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>TC-268-006 Tampered JWT signature on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>TC-268-007 Malformed JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>TC-268-008 alg=none JWT attack on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>TC-268-009 Tampered role claim in JWT returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>TC-268-019 User POST /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>TC-268-020 User PUT /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>TC-268-021 User DELETE /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>TC-268-023 Admin can access user route (profile)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>TC-268-026 User PUT assessment — no mutation</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>TC-268-027 Missing JWT on DELETE assessment — not deleted</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>TC-268-029 Profile without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>TC-268-030 Dashboard without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>TC-268-031 Unassigned assessment returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>TC-268-032 POST assessments without token returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>TC-268-033 Admin DELETE assessment succeeds</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>TC-268-034 No Bearer prefix returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>TC-268-035 Empty Bearer value returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>TC-268-036 Whitespace-only Bearer returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>TC-268-037 Basic auth scheme returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>TC-268-042 User on DELETE assessment is 403 not 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>TC-268-043 Tampered JWT on user route is 401 not 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>TC-268-044 401 response body has structured error</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>TC-268-046 Expired JWT error response contract</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>TC-268-048 E2E User login then dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>TC-268-049 Existing user routes still protected after middleware changes</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-008</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-008</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>TC-268-008 alg=none JWT attack on profile returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-002</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-002</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-027</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-027</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>TC-268-027 Missing JWT on DELETE assessment — not deleted</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-047</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-047</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>TC-268-047 E2E Admin login then admin route returns 201</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@smoke</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@smoke</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>TC-268-001 Valid JWT on GET /api/v1/profile returns 200</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@TC-268-037</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@TC-268-037</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>TC-268-037 Basic auth scheme returns 401</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>31</span>
+</span>
+<p class="name">@AuthenticationAndAccessControl</p>
+<p class="duration text-sm">31 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@AuthenticationAndAccessControl</h4>
+<span status="pass" class='badge log pass-bg'>31 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>TC-268-001 Valid JWT on GET /api/v1/profile returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>TC-268-004 Missing Authorization on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>TC-268-005 Expired JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>TC-268-006 Tampered JWT signature on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>TC-268-007 Malformed JWT on dashboard returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>TC-268-008 alg=none JWT attack on profile returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>TC-268-009 Tampered role claim in JWT returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>TC-268-018 Admin POST /api/v1/assessments returns 201</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>TC-268-019 User POST /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>TC-268-020 User PUT /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>TC-268-021 User DELETE /api/v1/assessments returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>TC-268-023 Admin can access user route (profile)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>TC-268-026 User PUT assessment — no mutation</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:32 pm</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>TC-268-027 Missing JWT on DELETE assessment — not deleted</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>TC-268-029 Profile without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>TC-268-030 Dashboard without token is protected (401)</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>TC-268-031 Unassigned assessment returns 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>TC-268-032 POST assessments without token returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>TC-268-033 Admin DELETE assessment succeeds</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>TC-268-034 No Bearer prefix returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>TC-268-035 Empty Bearer value returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>TC-268-036 Whitespace-only Bearer returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>TC-268-037 Basic auth scheme returns 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>TC-268-042 User on DELETE assessment is 403 not 401</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>TC-268-043 Tampered JWT on user route is 401 not 403</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>TC-268-044 401 response body has structured error</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>TC-268-046 Expired JWT error response contract</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>TC-268-047 E2E Admin login then admin route returns 201</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>TC-268-048 E2E User login then dashboard returns 200</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>15:08:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>TC-268-049 Existing user routes still protected after middleware changes</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>May 15, 2026 03:08:28 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>May 15, 2026 03:08:35 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>31</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>31</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>31</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"TC-268-001 Valid JWT on GET /api/v1/profile returns 200":0.559,"TC-268-002 Valid JWT on GET /api/v1/dashboard returns 200":0.224,"TC-268-004 Missing Authorization on profile returns 401":0.105,"TC-268-005 Expired JWT on dashboard returns 401":0.129,"TC-268-006 Tampered JWT signature on profile returns 401":0.237,"TC-268-007 Malformed JWT on dashboard returns 401":0.099,"TC-268-008 alg=none JWT attack on profile returns 401":0.131,"TC-268-009 Tampered role claim in JWT returns 401":0.223,"TC-268-018 Admin POST /api/v1/assessments returns 201":0.219,"TC-268-019 User POST /api/v1/assessments returns 403":0.233,"TC-268-020 User PUT /api/v1/assessments returns 403":0.207,"TC-268-021 User DELETE /api/v1/assessments returns 403":0.222,"TC-268-023 Admin can access user route (profile)":0.213,"TC-268-026 User PUT assessment — no mutation":0.229,"TC-268-027 Missing JWT on DELETE assessment — not deleted":0.098,"TC-268-029 Profile without token is protected (401)":0.1,"TC-268-030 Dashboard without token is protected (401)":0.103,"TC-268-031 Unassigned assessment returns 403":0.228,"TC-268-032 POST assessments without token returns 401":0.095,"TC-268-033 Admin DELETE assessment succeeds":0.212,"TC-268-034 No Bearer prefix returns 401":0.201,"TC-268-035 Empty Bearer value returns 401":0.099,"TC-268-036 Whitespace-only Bearer returns 401":0.104,"TC-268-037 Basic auth scheme returns 401":0.11,"TC-268-042 User on DELETE assessment is 403 not 401":0.201,"TC-268-043 Tampered JWT on user route is 401 not 403":0.215,"TC-268-044 401 response body has structured error":0.105,"TC-268-046 Expired JWT error response contract":0.099,"TC-268-047 E2E Admin login then admin route returns 201":0.22,"TC-268-048 E2E User login then dashboard returns 200":0.229,"TC-268-049 Existing user routes still protected after middleware changes":0.093
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>@TC-268-006</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-023</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@sanity</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@US-EPMICMPCOD-268</td>
+<td>31</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-026</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-021</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-029</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-036</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-009</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-042</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-019</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-046</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-033</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-048</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-049</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-030</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@feature:role-authorization</td>
+<td>31</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-043</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-031</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-018</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-020</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-034</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-044</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-004</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-005</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-007</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-035</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-001</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-032</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@regression</td>
+<td>25</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-008</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-002</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-027</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-047</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@smoke</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@TC-268-037</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@AuthenticationAndAccessControl</td>
+<td>31</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Project</td>
+<td>CodeVal Service</td>
+</tr>
+<tr>
+<td>Framework</td>
+<td>Cucumber + TestNG + Rest Assured</td>
+</tr>
+<tr>
+<td>Java</td>
+<td>25.0.1</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 31,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 31,
+failEvents: 0,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 0
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c05cd28cde1617b9d0c05a831daff6cb97fd9fd5/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "subtaskId": "EPMICMPCOD-479",
+  "jiraId": "QA-TASK-US-002-05",
+  "parentStoryId": "EPMICMPCOD-268",
+  "title": "Execute manual test cases for route-level role authorization",
+  "summary": "Manually execute all designed test cases for role-based route access and record actual vs expected results.",
+  "description": "Execute all test cases designed in QA-TASK-US-002-01 against the deployed environment. Cover all role and token combinations for each protected route. Record actual HTTP status codes, response bodies, and any unexpected behaviour. Track pass/fail status per test case and raise defect tickets for any failures before proceeding to automation.",
+  "testingType": "Manual Execution",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "4h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: Protected routes validate JWT signature, expiry, and required role claims before executing business logic.",
+    "AC-2: Admin-only endpoints reject authenticated users whose role claim is not Admin.",
+    "AC-3: Authenticated user routes reject requests with missing, expired, or invalid JWT tokens."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Every protected API request must pass JWT validation middleware before route handling.",
+    "BR-2: Role enforcement must distinguish Admin-only routes from authenticated User routes."
+  ],
+  "dependencyMapping": "QA-TASK-US-002-03 (EPMICMPCOD-477)",
+  "jiraMetadata": {
+    "issueId": "13983818",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-479"
+  }
+}
+

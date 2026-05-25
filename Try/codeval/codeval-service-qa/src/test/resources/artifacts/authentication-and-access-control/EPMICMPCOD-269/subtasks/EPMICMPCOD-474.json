@@ -1,0 +1,29 @@
+{
+  "subtaskId": "EPMICMPCOD-474",
+  "jiraId": "QA-TASK-US-001-06",
+  "parentStoryId": "EPMICMPCOD-269",
+  "title": "Execute regression tests for existing authentication flows",
+  "summary": "Verify that existing authentication-related functionality is not broken by JWT issuance changes.",
+  "description": "Run the existing authentication regression suite to confirm that previously working login, logout, and session management flows are unaffected by the JWT issuance implementation. Record any deviations from expected behaviour, log defects for regressions, and confirm all regression tests pass before story sign-off.",
+  "testingType": "Regression Testing",
+  "priority": "Major",
+  "status": "Open",
+  "originalEstimate": "3h",
+  "assigneeHint": "QA Engineer",
+  "acceptanceCriteriaMapping": [
+    "AC-1: The login flow accepts only company emails from the EPAM domain and rejects unsupported domains before token issuance.",
+    "AC-2: A successful login returns a signed JWT containing user identity, role, and expiry claims.",
+    "AC-3: Failed authentication attempts do not issue a JWT and return an authentication error response."
+  ],
+  "businessRuleMapping": [
+    "BR-1: Only EPAM-domain accounts are eligible for credential-based authentication."
+  ],
+  "dependencyMapping": "QA-TASK-US-001-03 (EPMICMPCOD-471)",
+  "jiraMetadata": {
+    "issueId": "13983808",
+    "issueType": "Sub-task",
+    "project": "EPMICMPCOD",
+    "jiraUrl": "https://jiraeu.epam.com/browse/EPMICMPCOD-474"
+  }
+}
+
